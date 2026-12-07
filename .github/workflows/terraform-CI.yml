@@ -42,11 +42,9 @@ jobs:
 
       # Prepare Python environment
       - name: Setup Python Environment
-        run: |
-          make bootstrap
-          curl -s https://raw.githubusercontent.com/terraform-linters/tflint/master/install_linux.sh | sudo bash
+        run: make bootstrap
 
-      # Run all required linters
+      # Run all required linters. make lint downloads the pinned tflint and checks its SHA-256 (see the Makefile)
       - name: Code Style Check
         run: make lint
 
