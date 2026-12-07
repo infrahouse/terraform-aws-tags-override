@@ -1,0 +1,13 @@
+# Checkov configuration for terraform-aws-tags-override module
+# Read by the Checkov Scan workflow (checkov --config-file .checkov.yml)
+
+framework:
+  - terraform
+
+# Paths not scanned: test fixtures and examples, not module code
+skip-path:
+  - test_data
+  - examples
+
+compact: true
+quiet: false

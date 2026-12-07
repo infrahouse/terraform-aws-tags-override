@@ -28,14 +28,10 @@ def test_module(tags, overrides, expected_result, keep_after):
     module_dir = osp.join(terraform_dir, "test_module")
 
     with open(osp.join(module_dir, "terraform.tfvars"), "w") as fp:
-        fp.write(
-            dedent(
-                f"""
+        fp.write(dedent(f"""
                 tags = {json.dumps(tags)}
                 overrides = {json.dumps(overrides)}
-                """
-            )
-        )
+                """))
 
     with terraform_apply(
         module_dir,
