@@ -1,2 +1,7 @@
 infrahouse-core ~= 0.17
 pytest-infrahouse ~= 0.15
+
+# Documentation dependencies
+mkdocs-material ~= 9.7
+mkdocs-minify-plugin ~= 0.8
+mkdocs-glightbox ~= 0.4
